@@ -191,6 +191,21 @@ figure img {
   width: 100%;
   height: auto;
 }
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 100;
+  padding: 10px 16px;
+  background: #34d399;
+  color: #0f172a;
+  font-weight: 700;
+  border-radius: 6px;
+  transform: translateY(-200%);
+}
+.skip-link:focus {
+  transform: translateY(0);
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .nav-button { transition: none; }
