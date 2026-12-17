@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI in surveillance technology</title>
+  <link rel="stylesheet" href="css/styles.css" type="text/css">
+</head>
+<body>
+ 
+  <nav aria-label="Main Navigation">
+    <ul class="nav-list">
+      <li>
+        <a href="#top" class="nav-button">
+          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+          </svg>
+          <span>Home</span>
+        </a>
+      </li>
+      <li><a href="#simulation" class="nav-button">Simulation</a></li>
+      <li><a href="#stakeholders" class="nav-button">Stakeholders</a></li>
+      <li><a href="#ethical-issues" class="nav-button">Ethical Issues</a></li>
+      <li><a href="#options" class="nav-button">Options</a></li>
+      <li><a href="#resources" class="nav-button">Resources</a></li>
+    </ul>
+  </nav>
+ 
+  <header id="top">
+    <h1>Under Watch</h1>
+  <figure>
+  <img src="images/ai-surveillance-technologies-f.jpg" alt="Illustration of people walking through a station, many outlined by digital tracking boxes">
+
+</figure>
+
+    <p>A license plate reader can record a vehicle's plate number,
+      location, and time.</p>
+      <p> Once those sightings become searchable,
+      who should have access to that information and for how long?
+    </p>
+  </header>
+ 
+  <main>
+    <section id="introduction">
+      <h2>Introduction</h2>
+ 
+      <p>This topic was developed as part of independent research on the ethical use of
+        artificial intelligence in surveillance cameras. It is intended to prompt critical
+        discussion among everyone involved.</p>
+ 
+      <p>A camera can capture a license plate, read it, and report it to law enforcement.
+        But what happens when the software misreads it? How many wrongful arrests have been
+        made because of this? Who can look up the information, and for how long? Where are
+        these cameras, and how are their locations chosen?</p>
+ 
+      <p>With the rapid development of AI, many companies and the government seem to want
+        to put it in every piece of technology they can. One area of particular concern is
+        surveillance technology, such as police cameras and Flock Safety cameras.</p>
+ 
+      <p>AI still has many flaws. There have been cases where automatic license plate
+        readers (ALPRs) mistakenly identified a person's car as a suspect's car, leading to
+        wrongful arrests. Although the technology has advanced rapidly, it isn't always
+        accurate, and we shouldn't rely on it to fix our problems just yet.</p>
+ 
+      <p>Many factors affect AI used in ALPRs, such as how accurate the model is and what
+        data it was trained on. There is also a concern about human bias: people's
+        prejudices, assumptions, or blind spots can end up baked into an AI system. Unlike
+        a random software glitch, this comes from human judgment and often leads to unfair
+        results.</p>
+ 
+        <section id="Deep dive">
+      <h2>A Deeper Dive</h2>
+      <p>Police departments use Flock safety cameras to help find stolen vehicles and investigate crimes. When a car ends up passing one of these cameras,
+         the system takes a picture of their license plate and uses the software to search the license plate, but it also has the ability to pick up on little
+          details such as the model of your car or any specific bumper sticker. Using data from the Atlas of Surveillance, I was able to identify that Indiana had
+           the most amount of flock safety cameras back in 2024, but now California has the most for 2026.</p>
+
+      <p>One of the ethical issues that was mentioned previously was what happens when police rely on an alert that turns out to be wrong. 
+        These cameras aren't 100% accurate and can misread your plates. Take Lindsey Isaacs's case; she spent 13 days in jail on vehicular homicide charges 
+        after a flock camera flagged her black Dodge Durango that was miles away from the actual culprit. The culprit's car was a maroon Durango, and later 
+        on prosecutors dropped the charges and arrested someone else, but it doesn't mention anything about anyone being held accountable other than the fact 
+        that the CEO and the chief executives of Axon Enterprise were invited to testify but declined to appear.</p>
+
+        <p>Another concern is that data collected to investigate local crimes can later be used for immigration enforcement, such as by ICE. Denver police
+           originally told the city’s board that the cameras would be used to find stolen vehicles and vehicles involved in hit and runs. Later on the board
+            found a setup error that made Denver's records searchable, and more than 1400 of those were immigration-related. While the logs only show the agencies
+             that searched the records, they do not show any specific people, if any, were arrested or deported as a result.</p>
+
+        <p>As we have seen throughout the year, flock cameras have been heavily enforced in many different areas around the world. They claim that they 
+          are using them to prevent crimes and such other things, but looking at the current political state of the world, we know that is not their true
+           intention. These cameras have been used to track down and target immigrants using "distinctive features" that are meant to collect data and report 
+           it back. According to the University of Michigan, "ICE is used to track, arrest, and deport people. ICE contracts with private companies and collects
+            information from other government agencies to amass tremendous quantities of sensitive data, including locations and real-time movements, biometrics,
+             and online behaviors. These tactics raise many civil rights concerns, including Fourth Amendment violations."</p>
+
+        <p>Along with the use of AI in surveillance technology comes the data centers needed to cool down the servers that are using and processing data. 
+          A typical medium-sized data center uses up to 300,000 gallons of water per day. While AI using water is a problem for every other ethical issue dealing 
+          with AI, data centers that flock uses tend to use more water than your typical chatbot conversation.</p>
+
+      <h3>How an ALPR Reads Your Plate</h3>
+      <div class="story">
+         <figure>
+  <img src="images/ALPRs.jpeg" alt="Illustration of an ALPR in action">
+  
+</figure>
+      <ol class="steps">
+        <li><h3>1. Capture</h3><p>Fixed cameras (on poles, bridges, streetlights, or parking lots)
+       or mobile units (on patrol cars, trailers, or vendor vehicles) snap plate and contextual vehicle images 
+       day or night, frequently using infrared illumination to cut glare and low light</p></li>
+
+    <li><h3>2. Read & extract:</h3><p>Computer vision locates the plate region, OCR converts the characters
+       into digital text, and AI/analytics may also log plate state, vehicle make, color, body type, or travel 
+       direction.</p></li>
+
+    <li><h3>3. Tag & transmit:</h3><p>Each read is bundled with a timestamp, GPS coordinates, and images,
+       then sent to an onboard computer or central/cloud server.</p></li>
+
+    <li><h3>4. Match & store:</h3><p>Software checks the plate against "hot lists" 
+      (stolen cars, warrants, Amber/Silver Alerts, vehicles tied to crimes) for real-time alerts, while
+       retaining historical logs for later searches.</p></li>
+      </ol>
+      </div>
+    </section>
+ 
+    <section id="simulation">
+  <h2>Try the simulation: How Long Should Saul’s Trips Be Saved?</h2>
+  <p>This is a fictional example. Choose how long plate records are kept, then see which of Saul’s trips police could still search.</p>
+
+  <div class="choices" role="group" aria-label="How long records are kept">
+    <button type="button" data-hours="48" aria-pressed="true">48 hours</button>
+    <button type="button" data-hours="168" aria-pressed="false">7 days</button>
+    <button type="button" data-hours="720" aria-pressed="false">30 days</button>
+  </div>
+
+  <ul class="trips">
+    <li data-age="0"><span>Today: drove to work</span> <strong></strong></li>
+    <li data-age="48"><span>2 days ago: drove to the gym</span> <strong></strong></li>
+    <li data-age="120"><span>5 days ago: drove to the grocery store</span> <strong></strong></li>
+    <li data-age="480"><span>20 days ago: went fishing</span> <strong></strong></li>
+  </ul>
+
+  <p id="summary" role="status"></p>
+  <p>Shorter limits protect privacy, but police may lose records they need for a crime reported later.</p>
+</section>
+
+<style>
+  .choices { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+  .choices button {
+    padding: 10px 18px;
+    font: inherit;
+    cursor: pointer;
+    color: #e2e8f0;
+    background: #1e293b;
+    border: 2px solid #64748b;
+    border-radius: 6px;
+  }
+  .choices button[aria-pressed="true"] { color: #0f172a; background: #34d399; border-color: #34d399; }
+  .choices button:focus-visible { outline: 3px solid #ffbf47; outline-offset: 2px; }
+  .trips { list-style: none; padding: 0; }
+  .trips li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 14px 0 14px 16px;
+    border-left: 4px solid #34d399;
+    border-bottom: 1px solid #334155;
+  }
+  .trips li.deleted { border-left: 4px dashed #64748b; }
+  #summary { font-weight: 700; }
+</style>
+
+<script>
+  (() => {
+    const buttons = document.querySelectorAll(".choices button");
+    const trips = document.querySelectorAll(".trips li");
+    const summary = document.querySelector("#summary");
+
+    function update(chosen) {
+      const limit = Number(chosen.dataset.hours);
+      let saved = 0;
+      buttons.forEach(b => b.setAttribute("aria-pressed", b === chosen));
+      trips.forEach(trip => {
+        const kept = Number(trip.dataset.age) <= limit;
+        if (kept) saved++;
+        trip.classList.toggle("deleted", !kept);
+        trip.querySelector("strong").textContent = kept ? "Still searchable" : "Deleted";
+      });
+      summary.textContent = `With a ${chosen.textContent} limit, police can search ${saved} of Saul’s ${trips.length} trips.`;
+    }
+
+    buttons.forEach(b => b.addEventListener("click", () => update(b)));
+    update(buttons[0]);
+  })();
+</script>
+
+<section id="access">
+  <h2>Who Can Search Saul’s Records?</h2>
+  <p>Choose who gets access, then see the tradeoff.</p>
+
+  <div class="choices access-choices" role="group" aria-label="Who can search the records">
+    <button type="button" aria-pressed="false"
+      data-benefit="Searches are tied to an investigation."
+      data-risk="Someone could still enter a false reason, so audits are needed.">Local officers with a case number</button>
+    <button type="button" aria-pressed="false"
+      data-benefit="Officers can get leads faster."
+      data-risk="Records are easier to misuse for personal reasons.">Any officer in the department</button>
+    <button type="button" aria-pressed="false"
+      data-benefit="Police can follow a car across cities."
+      data-risk="Records may be used for other purposes, such as immigration enforcement.">Outside agencies too</button>
+  </div>
+
+  <div id="access-result" role="status"></div>
+</section>
+
+<script>
+  (() => {
+    const buttons = document.querySelectorAll(".access-choices button");
+    const result = document.querySelector("#access-result");
+
+    buttons.forEach(button => button.addEventListener("click", () => {
+      buttons.forEach(b => b.setAttribute("aria-pressed", b === button));
+      result.innerHTML = `<p><strong>Benefit:</strong> ${button.dataset.benefit}</p>
+        <p><strong>Risk:</strong> ${button.dataset.risk}</p>`;
+    }));
+  })();
+</script>
+
+
+    <section id="stakeholders">
+      <h2>Meet the stakeholders</h2>
+      <p>Saul McGill, Indiana resident:
+The average joe that lives in Indiana, which is a flock-heavy state, meaning that the presence of flock cameras is almost everywhere. He wants them removed 
+because he feels that recording his everyday trip comes at too high of a cost to his privacy. If one day Saul gets flagged by a camera, it could mistakenly
+ identify him as a criminal and lead to him getting arrested or get in trouble with law enforcement. The AI is also biased against women and minorities due
+  to the fact that it wasn't trained properly. If the cameras were to end up staying, he would want stricter limits on who has access to the records and how 
+  long they are kept for.
+</p>
+
+  <p>Alex Braun, Texas police officer:
+Alex values the quick leads camera alerts give him, but relies on them so heavily that he has missed errors
+ in past arrests. A wrong match can send police after the wrong driver and damage public trust in his
+  department.</p>
+
+  <p>Dwight Scott, CEO of a surveillance camera company:
+Dwight wants to keep the cameras in service and win more contracts. He says better accuracy and tighter search
+ controls will answer public concerns, but he knows about current flaws and doesn't see fixing them as urgent.
+ Environmental costs from his data centers aren't a priority for him.</p>
+
+ <p>These are fictional scenarios for illustrative purposes.</p>
+    </section>
+ 
+    <section id="ethical-issues">
+      <h2>Ethical Issues</h2>
+      <p>Privacy: My main concern is the amount of privacy that we are able to have with these cameras. 
+        There have been cases where law enforcement has used these cameras to find certain people that 
+        they know. How well is our privacy protected? Who has access to this information, and what can 
+        they see with just one scan of our license plates?</p>
+
+      <p>Accuracy: Since law enforcement doesn't really take the time to confirm the information they 
+        have, even while AI could correct its error if you pointed it out and told it to, it wouldn't 
+        be able to do so when reporting a license plate.
+</p>
+
+      <p>Misuse: As I previously mentioned in my concern about privacy, people have been able to use these
+         cameras to track down someone for personal reasons. There are already cases regarding this matter, 
+         especially with law enforcement. 
+</p>
+
+      <p>Accountability: If a camera misreads a plate and sends police after the wrong person,
+         who is responsible: the officer, the department or the company?</p>
+
+      <p>Unequal impact: Although we can presume that these cameras are concentrated in locations with higher
+        crime rates, this implies that people may be continuously watched, which I believe violates their right
+        to privacy.
+</p>
+
+      <p>Environment:Like every issue concerning AI, the environmental impact is the biggest issue that we have.
+         It takes multiple data centers to keep these ALPRs running and storing data, which can use up 300,000 gallons 
+         of water per day. 
+.</p>
+    </section>
+ 
+    <section id="options">
+      <h2>What options do we have?</h2>
+      <h3>Option 1: Completely abolish the use of AI in surveillance technology</h3>
+      <p> While this may be a good thing for our privacy and rights,the AI has actually helped stop crimes and prevent them before they have happened. With that
+         being said, this option is technically impossible because it has the potential to do more good than bad. This respects the rights of the average civilian but not the rights of law
+           enforcement or companies.
+  <figure>
+  <img src="images/NOAi.jpg" alt="Illustration of a license plate reader with a red circle and line through it">
+ 
+</figure>
+           <h4>Looking through the lens:</h4>
+           <p>This option gives residents the most protection from automated tracking and stops law enforcement from acting 
+            on incorrect information from AI alerts. However, this means that police would lose a tool for finding vehicles quickly, and surveillance 
+            companies would lose money.</p>
+
+            <p>Abolishing AI could rebuild the trust in communities where residents feel constantly monitored. However, abolishing AI could make some investigations
+               slower because officers would have to review footage manually. The community would have to decide how much it values investigations compared with being
+                tracked.
+</p>
+</p>
+
+      <h3>Option 2: Improve AI technology by training it on more diverse and accurate data</h3>
+      <p>Law enforcement should also double-check any information that is flagged 
+        by the AI before making any sort of decision. This reduces the chances of people being mislabeled as criminals and eliminates the bias towards women 
+        and minorities. However, this could cost more, and police officers would have to spend more time verifying that the information is correct, and even 
+        then the AI still can potentially make a mistake no matter how much you train it. This respects everyone's rights fairly; it comes to a point where most
+         people can agree upon and not worry much.
+</p>
+
+<p> With these safeguards in place, we can reduce the risk of mistaken stops and limit how long data about residents records could 
+  be stored and searched for errors and misuse would still be possible, so residents should have a way to challenge an inaccurate record.
+</p>
+
+<p> Verification asks officers to exercise care and judgement just like audits ask departments and vendors to be honest about mistakes 
+  and correct them. Those responsibilities take staff time and money, and with the shorter time period to review the data, it could make
+   it harder to investigate crimes reported days later.
+</p>
+
+      <h3>Option 3: Limit the amount of data being collected</h3>
+      <p>We can create strict rules on how long any surveillance company can store our data for. If it isn't
+         being used for an active investigation, then it should automatically be deleted between 24 and 48 hours. This reduces the amount of data being 
+         collected, and if there were to be a data breach, then there wouldn't be much to attack. However, this can really impact law enforcement since they
+          could lose information that could become useful in future investigations and make investigating older crimes more difficult.
+</p>
+
+<p> Officers could get leads quickly and search older records when a crime is reported later. Having broad access could also allow 
+  records collected for local investigations to be used for other purposes, such as immigration enforcement. If our residents lose confidence
+   in how police handle their data, that could weaken the trust within the community.
+</p>
+
+<p>Automatic deletion shows restraint by keeping only what is needed. It doesn't replace responsibility: officers 
+  should still verify alerts, and departments and vendors still need audits to catch mistakes and correct them.
+</p>
+  
+
+    <section id="discussion">
+  <h2>Discussion Questions</h2>
+    <p>Should we allow the continued use of AI with all of the negative impacts we have seen it have on the environment and the harm it has caused to the general public?</p>
+    <p>Do you think that if AI gets close to 100% accuracy, it would be justifiable to monitor the public, or would you still consider it an invasion of privacy?
+    </p>
+    <p>Who should be held responsible if an innocent person is mistakenly labeled as a criminal and arrested?
+    </p>
+    <p>Since AI has a lot of bias within it, especially against certain groups of people, should it still be allowed to operate?
+    </p>
+    <p>Should law enforcement be able to use AI information to make arrests, or should they have to verify it before making that decision?
+    </p>
+ 
+</section>
+ 
+    <section id="resources">
+      <h2>Resources</h2>
+      <ul>
+        <li>https://www.inquirer.com/news/nation-world/flock-license-plate-cameras-stalking-20260804.html</li>
+        <li>https://blog.nwf.org/2025/12/data-centers-101/</li>
+        <li>https://nvlpubs.nist.gov/nistpubs/ir/2019/NIST.IR.8280.pdf</li>
+        <li>https://www.wesh.com/article/woman-wrongfully-arrested-in-deadly-i-4-crash-speaks-out-after-charges-dropped/71393304</li>
+      </ul>
+    </section>
+  </main>
+ 
+</body>
+</html>
